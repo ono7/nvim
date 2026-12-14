@@ -94,9 +94,9 @@ local hl_groups = {
 	Type = { fg = fg },
 	Function = { fg = fg },
 
-	["@type"] = { fg = red },
+	["@type"] = { fg = blue },
 	["@type.go"] = {},
-	["@type.builtin"] = { fg = red },
+	["@type.builtin"] = { fg = blue },
 	["@number"] = { fg = red },
 	["@function"] = { fg = fg },
 	["@function.call"] = { fg = fg },
